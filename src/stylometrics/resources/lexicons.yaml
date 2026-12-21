@@ -1,0 +1,149 @@
+version: 1
+
+simile:
+  markers: ["like", "as"]
+  comparison_verbs: ["resemble", "remind", "seem", "look", "sound", "feel", "taste", "smell"]
+  excluded_objects: ["this", "that", "these", "those", "it", "them", "him", "her", "me", "you", "us", "everything", "nothing", "anything", "something", "crazy", "hell", "mad"]
+  figurative_nouns: ["dream", "nightmare", "ghost", "angel", "devil", "monster", "beast", "statue", "stone", "ice", "fire", "wave", "earthquake", "storm", "whirlwind", "tornado", "jungle", "zoo", "circus", "madhouse", "prison", "cage", "tomb", "graveyard", "heaven", "hell", "paradise", "film", "movie", "photograph", "painting", "cartoon", "mirage", "illusion", "shadow", "echo", "song", "symphony", "machine", "robot", "puppet", "clock", "crystal", "glass", "mirror", "maze", "labyrinth"]
+  cliches: ["as white as snow", "as cold as ice", "as black as coal", "like a dream", "like a charm", "like the wind", "like a rock", "like a baby", "like a glove", "like clockwork", "as old as time", "as light as a feather", "as busy as a bee", "as quiet as a mouse"]
+
+metaphor:
+  sensory_adjectives: ["cold", "warm", "hot", "icy", "freezing", "burning", "fiery", "sweet", "bitter", "sour", "sharp", "soft", "hard", "heavy", "light", "dark", "bright", "deep", "shallow", "golden", "silver", "iron", "stone", "stormy", "sunny", "frozen", "melting", "electric", "magnetic", "toxic", "poisonous", "clean", "dirty", "empty", "hollow", "open", "closed", "clear", "murky", "muddy", "transparent", "brittle", "fragile", "solid", "liquid", "raw"]
+  transferred_adjectives: ["criminal", "guilty", "innocent", "wise", "foolish", "cruel", "kind", "gentle", "brutal", "honest", "dishonest", "brave", "cowardly", "lazy", "diligent", "patient", "impatient", "helpless", "nervous", "anxious", "angry", "sad", "happy", "lonely", "proud", "jealous"]
+  source_nouns: ["sea", "ocean", "storm", "wave", "tide", "flood", "river", "stream", "waterfall", "fire", "flame", "blaze", "ice", "frost", "snow", "wind", "whirlwind", "avalanche", "earthquake", "volcano", "jungle", "forest", "desert", "garden", "mountain", "cliff", "abyss", "pit", "cage", "prison", "trap", "labyrinth", "maze", "wall", "fortress", "castle", "bridge", "road", "path", "journey", "voyage", "anchor", "compass", "map", "key", "door", "window", "mirror", "shadow", "light", "darkness", "heat", "cold", "wound", "scar", "disease", "poison", "medicine", "cure", "weight", "burden", "chain", "net", "web", "thread", "fabric", "knot", "blade", "arrow", "sword", "armor", "shield", "weapon", "battlefield", "minefield", "quicksand", "whirlpool", "vortex", "dawn", "dusk", "night", "winter", "spring", "summer", "autumn", "harvest", "seed", "root", "branch", "ray", "sunbeam", "glow", "spark", "ember", "furnace", "iceberg", "lighthouse", "harbor", "blanket", "veil", "cloak", "mask", "stage", "script", "drama", "symphony", "echo", "voice", "whisper", "scream", "song", "melody", "rhythm", "dance", "game", "chessboard", "puzzle", "riddle", "ladder", "staircase", "foundation", "pillar", "beam", "needle", "tapestry", "kaleidoscope", "prism", "photograph", "painting", "canvas", "palette", "ink", "paper"]
+  physical_verbs: ["swallow", "devour", "chew", "digest", "bite", "grasp", "grab", "seize", "clutch", "crush", "squeeze", "tear", "rip", "break", "smash", "shatter", "crack", "burn", "melt", "freeze", "cut", "stab", "pierce", "hit", "strike", "beat", "throw", "catch", "bury", "dig", "wash", "drown", "choke", "suffocate", "wrap", "cover", "fill", "pour", "spill", "plant", "harvest", "weave", "knit", "carve", "sculpt", "build", "construct", "demolish", "heal", "wound", "bleed", "hold", "carry", "bear", "shoulder", "swing", "wield", "sharpen", "polish", "grind", "flood", "unearth"]
+  light_verb_objects: ["meeting", "conversation", "discussion", "decision", "appointment", "party", "event", "ceremony", "vote", "election", "interview", "trial", "class", "session", "step", "look", "smile", "breath", "chance", "break", "shower", "walk", "nap", "seat", "note", "picture", "photo", "glimpse", "sight", "cold", "flu", "train", "bus", "interest", "attention", "view", "opinion", "belief", "record", "title", "position", "job", "role", "place", "degree", "promise", "grudge", "thought", "memory", "hope", "gaze", "name", "will", "book", "sound", "noise", "smell", "taste", "touch", "pain", "pamphlet", "newspaper", "magazine", "document", "paper", "menu", "hold", "answer", "answers", "mail", "letter", "email", "message", "text"]
+  figurative_predicates: ["angel", "devil", "demon", "beast", "monster", "ghost", "shadow", "rock", "stone", "sunshine", "storm", "fire", "ice", "ocean", "mountain", "ray", "star", "sun", "moon", "light", "darkness", "dream", "nightmare", "prison", "cage", "jungle", "battlefield", "circus", "zoo", "machine", "robot", "puppet", "clone", "sheep", "wolf", "shark", "snake", "pig", "pigsty", "madhouse", "asylum", "tomb", "graveyard", "furnace", "oven", "icebox", "paradise", "heaven", "hell", "joke", "factory", "dungeon", "labyrinth", "wasteland", "desert", "oasis"]
+  cliches: ["time is money", "life is a journey", "love is war", "the world is a stage", "a sea of faces", "the weight of the world", "a storm of protest", "a wave of panic", "heart of stone", "broken heart"]
+
+personification:
+  human_verbs: ["whisper", "murmur", "mutter", "mumble", "sigh", "gasp", "weep", "sob", "laugh", "giggle", "chuckle", "smile", "grin", "frown", "scowl", "pout", "blush", "tremble", "shiver", "dream", "remember", "forget", "reminisce", "regret", "mourn", "grieve", "ache", "yearn", "hope", "fear", "dread", "worry", "wonder", "think", "believe", "know", "realize", "understand", "imagine", "decide", "choose", "want", "wish", "pray", "beg", "plead", "promise", "lie", "confess", "apologize", "forgive", "betray", "deceive", "mock", "tease", "sing", "dance", "sleep", "wake", "watch", "stare", "gaze", "listen", "speak", "talk", "scream", "shout", "cry", "kiss", "embrace", "marry", "play", "fight", "argue", "complain", "boast", "curse", "thank", "greet", "welcome", "invite", "seduce", "abandon", "comfort", "punish", "reward", "judge", "rule", "obey", "command", "serve", "protect", "answer", "reply", "call"]
+  personification_adjectives: ["lonely", "lonesome", "angry", "furious", "enraged", "anxious", "nervous", "worried", "afraid", "frightened", "terrified", "happy", "sad", "miserable", "joyful", "cheerful", "melancholy", "gloomy", "hopeful", "desperate", "content", "proud", "jealous", "envious", "resentful", "bitter", "impatient", "stubborn", "guilty", "amused", "bored", "tired", "exhausted", "restless", "ashamed", "heartbroken", "grieving"]
+  human_adjectives: ["lonely", "lonesome", "angry", "furious", "enraged", "calm", "serene", "anxious", "nervous", "worried", "afraid", "frightened", "terrified", "happy", "sad", "miserable", "joyful", "cheerful", "melancholy", "gloomy", "hopeful", "desperate", "content", "proud", "arrogant", "humble", "jealous", "envious", "kind", "cruel", "gentle", "brutal", "generous", "selfish", "greedy", "honest", "dishonest", "faithful", "unfaithful", "forgiving", "resentful", "bitter", "patient", "impatient", "stubborn", "wise", "foolish", "clever", "stupid", "curious", "suspicious", "guilty", "innocent", "amused", "bored", "tired", "exhausted", "brave", "cowardly", "confident", "shy", "bold", "polite", "rude", "friendly", "hostile", "loving", "hateful", "compassionate", "indifferent", "apologetic", "grateful", "ungrateful", "hopeless", "restless"]
+  institution_subjects: ["white house", "kremlin", "pentagon", "capitol", "downing street", "westminster", "hollywood", "wall street", "silicon valley", "brussels", "washington", "city hall", "fed", "federal reserve", "treasury", "parliament", "congress", "senate", "court", "supreme court", "police", "government", "administration", "ministry", "department", "committee", "council", "board", "company", "firm", "corporation", "bank", "university", "school", "church", "army", "navy", "team", "club", "party", "union", "press", "media", "newspaper", "studio", "label", "brand", "country", "nation", "state", "city", "town", "village", "palace", "crown", "bench", "pulpit", "stage"]
+  expressive_nouns: ["song", "story", "film", "movie", "book", "letter", "poem", "painting", "play", "scene", "ending", "tale", "novel", "speech", "joke", "smile", "face", "voice", "eyes", "expression", "tone", "words", "laugh", "laughter", "kiss", "kisses", "hug", "grin", "sigh", "cry", "scream", "shout", "whisper"]
+  time_nouns: ["day", "night", "morning", "evening", "afternoon", "hour", "moment", "minute", "second", "week", "month", "year", "decade", "century", "summer", "winter", "spring", "autumn", "fall", "season", "time", "era", "age", "today", "tonight", "tomorrow", "yesterday", "now", "birthday", "anniversary", "holiday", "weekend"]
+
+hyperbole:
+  number_words: ["million", "billion", "trillion", "thousand", "hundred", "dozen", "zillion", "gazillion"]
+  number_nouns: ["times", "years", "days", "hours", "minutes", "seconds", "miles", "tears", "reasons", "ways"]
+  intensifiers: ["absolutely", "completely", "totally", "utterly", "entirely", "perfectly", "thoroughly", "fully", "literally", "truly", "really", "so", "too", "incredibly", "extremely", "insanely", "ridiculously", "terribly", "awfully", "dreadfully", "massively", "hugely"]
+  absolute_adjectives: ["unique", "perfect", "impossible", "eternal", "infinite", "endless", "dead", "destroyed", "finished", "over", "absolute", "supreme", "ultimate", "universal", "inevitable", "irreversible", "unprecedented"]
+  extreme_adjectives:
+    enormous: 0.70
+    huge: 0.50
+    gigantic: 0.80
+    massive: 0.60
+    immense: 0.75
+    colossal: 0.85
+    tremendous: 0.70
+    endless: 0.80
+    eternal: 0.85
+    infinite: 0.85
+    boundless: 0.80
+    everlasting: 0.80
+    ultimate: 0.55
+    perfect: 0.65
+    unique: 0.65
+    impossible: 0.55
+    terrible: 0.45
+    awful: 0.45
+    horrible: 0.55
+    fantastic: 0.55
+    amazing: 0.55
+    incredible: 0.65
+    unbelievable: 0.75
+    furious: 0.65
+    terrified: 0.75
+    starving: 0.80
+    freezing: 0.65
+    boiling: 0.65
+    ecstatic: 0.75
+    devastated: 0.75
+    shattered: 0.65
+    crushed: 0.55
+    exhausted: 0.65
+    hilarious: 0.55
+    desperate: 0.55
+    agony: 0.75
+    nightmare: 0.75
+    catastrophe: 0.75
+    disaster: 0.75
+    miracle: 0.65
+    genius: 0.55
+    idiot: 0.55
+  embodied_words: ["starving", "freezing", "boiling", "dying", "famished", "parched"]
+  idioms: ["to die for", "scared to death", "worried sick", "sick to death", "could eat a horse", "the best thing ever", "the worst thing ever", "a ton of", "tons of", "a mountain of", "floods of", "for ever and ever", "on top of the world", "over the moon", "died a thousand deaths", "a thousand times", "a million times", "in a million years", "not in a million years", "love you to the moon", "the end of the world", "the whole world"]
+  quantifiers: ["all", "every", "everyone", "everybody", "everything", "always", "never", "none", "nobody", "nothing", "whole", "entire", "forever", "anywhere", "everywhere"]
+
+oxymoron:
+  pairs:
+    - ["deafening", "silence"]
+    - ["living", "death"]
+    - ["living", "dead"]
+    - ["bitter", "sweet"]
+    - ["open", "secret"]
+    - ["alone", "together"]
+    - ["old", "news"]
+    - ["same", "difference"]
+    - ["pretty", "ugly"]
+    - ["virtual", "reality"]
+    - ["controlled", "chaos"]
+    - ["wise", "fool"]
+    - ["cruel", "kindness"]
+    - ["sweet", "sorrow"]
+    - ["cold", "fire"]
+    - ["burning", "ice"]
+    - ["dark", "light"]
+    - ["true", "lie"]
+    - ["honest", "thief"]
+    - ["friendly", "enemy"]
+    - ["minor", "miracle"]
+    - ["random", "order"]
+    - ["cheerful", "pessimist"]
+    - ["optimistic", "pessimism"]
+    - ["silent", "scream"]
+    - ["screaming", "silence"]
+    - ["frozen", "heat"]
+    - ["fiery", "ice"]
+    - ["painful", "pleasure"]
+    - ["pleasant", "pain"]
+    - ["gentle", "violence"]
+    - ["violent", "peace"]
+    - ["loving", "hate"]
+    - ["heavy", "lightness"]
+    - ["serious", "vanity"]
+    - ["sick", "health"]
+    - ["beautiful", "disaster"]
+    - ["glorious", "defeat"]
+    - ["friendly", "fire"]
+    - ["jumbo", "shrimp"]
+    - ["small", "crowd"]
+    - ["working", "vacation"]
+    - ["conspicuous", "absence"]
+    - ["known", "secret"]
+    - ["sound", "silence"]
+    - ["quiet", "rage"]
+    - ["sweet", "bitterness"]
+    - ["hopeful", "despair"]
+    - ["bright", "shadow"]
+    - ["warm", "ice"]
+    - ["young", "death"]
+  single_words: ["bittersweet", "bittersweetness"]
+
+litotes:
+  phrases: ["not bad", "not uncommon", "not without", "no small", "no mean", "not half bad", "not indifferent", "not insignificant", "not unimportant", "not unhappy", "not displeased", "not unattractive", "not unkind", "not the worst", "not entirely wrong", "no stranger to"]
+  negative_adjectives: ["bad", "worse", "worst", "awful", "terrible", "horrible", "poor", "weak", "wrong", "ill", "sick", "unhappy", "uncommon", "unusual", "insignificant", "unimportant", "displeased", "unattractive", "unkind", "unstable", "impossible", "incapable", "incompetent", "dishonest", "unfair", "unwise", "unsafe", "uncertain", "unclear", "unsympathetic", "unhelpful", "useless", "worthless", "meaningless", "pointless", "hopeless", "helpless", "joyless", "friendless", "restless", "careless", "thoughtless", "tasteless", "humorless", "charmless"]
+
+metonymy:
+  institutions: ["white house", "kremlin", "pentagon", "capitol", "downing street", "westminster", "hollywood", "wall street", "silicon valley", "brussels", "washington", "city hall", "fed", "federal reserve", "treasury", "parliament", "congress", "senate", "supreme court", "palace", "crown", "bench", "pulpit", "press", "stage", "company", "firm", "corporation", "government", "administration", "ministry", "department", "committee", "council", "board", "bank", "university", "school", "church", "army", "navy", "team", "club", "party", "union", "media", "newspaper", "studio", "court"]
+  communication_verbs: ["say", "tell", "announce", "confirm", "deny", "declare", "state", "report", "claim", "insist", "warn", "order", "ban", "approve", "reject", "condemn", "urge", "reveal", "admit", "argue", "demand", "request", "decide", "rule", "vote", "sue", "investigate", "charge"]
+  finance_verbs: ["crash", "rally", "fall", "rise", "plunge", "soar", "tumble", "slump", "climb", "jump", "drop", "gain", "lose", "close", "open"]
+  emotion_verbs: ["love", "hate", "fear", "admire", "distrust", "embrace", "reject"]
+  motion_verbs: ["walk", "drive", "go", "come", "visit", "reach", "arrive", "leave", "pass", "stand", "live", "move", "travel", "enter", "approach"]
+  substance_nouns: ["bottle", "glass", "cup", "flask", "jug"]
+  consumption_verbs: ["drink", "hit", "crack", "open", "pour", "swallow", "sip"]
+
+irony:
+  positive_words: ["great", "wonderful", "perfect", "lovely", "fantastic", "amazing", "awesome", "terrific", "brilliant", "excellent", "marvelous", "splendid", "nice", "good", "fine", "super", "delightful", "joy", "love", "thrilled", "excited", "lucky", "blessed"]
+  negative_cues: ["but", "again", "of course", "another", "flat tire", "traffic", "rain", "late", "broke", "lost", "fired", "dead", "sick", "wrong", "mess", "disaster", "problem", "trouble", "never", "nothing", "no one", "alone", "crying", "pain", "hurt", "stuck", "ruined", "worst", "hate", "tired"]
