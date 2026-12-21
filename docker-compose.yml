@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      STYLOMETRICS_LOG_LEVEL: INFO
+      STYLOMETRICS_MAX_TEXT_CHARS: "200000"
+    restart: unless-stopped
