@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stylometrics"
+version = "0.1.0"
+description = "Stylometrics analyzer — trope detection pipeline"
+requires-python = ">=3.10"
+dependencies = [
+  "spacy>=3.8,<4",
+  "pymusas>=0.4,<1",
+  "nltk>=3.8",
+  "PyYAML>=6.0",
+  "tqdm>=4.65",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.30,<1",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "httpx>=0.27", "ruff>=0.8", "pre-commit>=3.7", "debugpy>=1.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stylometrics = ["resources/*.json", "resources/*.yaml", "resources/*.tsv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "unit: fast tests; external NLP dependencies mocked",
+  "integration: requires downloaded spaCy model and NLTK data",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/conftest.py" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "double"

@@ -1,0 +1,32 @@
+# Environments and local runtimes
+.venv/
+.python/
+.uv-cache/
+uv-aarch64-apple-darwin/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+htmlcov/
+.coverage
+
+# Downloaded NLP data and generated intermediate reports
+data/nltk_data/
+data/output/
+.docker/
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Course documents (not part of the application)
+*.docx
