@@ -21,6 +21,7 @@ data/nltk_data/
 data/output/
 .docker/
 .env
+.pre-commit-cache/
 
 # OS / editor
 .DS_Store
